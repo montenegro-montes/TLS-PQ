@@ -140,3 +140,20 @@ Cleanly exits the framework.
 
 ---
 
+## 📖 How to cite
+
+If you use this repository, please cite the software (see `CITATION.cff` or the "Cite this repository" button) and the related article:
+
+- Montenegro, J. A., Rios, R., & Lopez-Cerezo, J. (2026). A performance evaluation framework for post-quantum TLS. *Future Generation Computer Systems*, 175, 108062. https://doi.org/10.1016/j.future.2025.108062
+- Rios, R., Montenegro, J. A., Muñoz, A., & Ferraris, D. (2025). Toward the Quantum-Safe Web: Benchmarking Post-Quantum TLS. *IEEE Network*, 39(5), 247-253. https://doi.org/10.1109/MNET.2025.3531116
+
+## 📜 License
+
+- **Code** (scripts, Dockerfiles, configuration): MIT License, see [`LICENSE`](LICENSE).
+- **Data** (logs, CSV files, captures and figures): [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/).
+- **Third-party components** keep their own licenses, see [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md).
+
+## 💶 Funding
+
+[COMPLETAR: proyecto y referencia, igual que en los agradecimientos del artículo]
+
