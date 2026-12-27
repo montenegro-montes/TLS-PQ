@@ -155,5 +155,5 @@ If you use this repository, please cite the software (see `CITATION.cff` or the 
 
 ## 💶 Funding
 
-[COMPLETAR: proyecto y referencia, igual que en los agradecimientos del artículo]
+This work was supported in part by the **SecTwin 5.0 Project** (grant **TED2021-129830B-I00**, MCIN/AEI/10.13039/501100011033), the European Union through **NextGenerationEU/PRTR**, and the Universidad de Málaga/CBUA.
 
